@@ -175,3 +175,7 @@ nav a:hover:after{width:100%}
 
 .draftbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--red);color:#fff;text-align:center;font:600 13px 'Nunito Sans';letter-spacing:.1em;text-transform:uppercase;padding:7px 10px}
 body{padding-bottom:34px}
+
+/* v5: brighter landing */
+.banner.tall:before{background:linear-gradient(90deg,rgba(18,18,18,.92) 0%,rgba(18,18,18,.55) 30%,rgba(18,18,18,0) 62%)}
+.banner.tall:after{height:60px}
