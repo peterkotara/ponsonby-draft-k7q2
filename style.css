@@ -179,3 +179,6 @@ body{padding-bottom:34px}
 /* v5: brighter landing */
 .banner.tall:before{background:linear-gradient(90deg,rgba(18,18,18,.92) 0%,rgba(18,18,18,.55) 30%,rgba(18,18,18,0) 62%)}
 .banner.tall:after{height:60px}
+.banner.tall:before{background:linear-gradient(90deg,rgba(18,18,18,.9) 0%,rgba(18,18,18,.45) 28%,rgba(18,18,18,0) 55%)}
+.banner .inner h1,.banner .inner .lead,.banner .inner .kicker{text-shadow:0 2px 22px rgba(0,0,0,.75),0 0 4px rgba(0,0,0,.5)}
+.banner.tall .inner{max-width:760px}
