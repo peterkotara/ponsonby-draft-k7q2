@@ -3,50 +3,72 @@
 <title>Finishes — Ponsonby Floor Sanding (draft)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7"></head><body>
+<link rel="stylesheet" href="style.css?v=8"></head><body>
 <header><a class="logo" href="index.html"><img src="img/ring.svg" alt=""><span>Ponsonby Floor Sanding</span></a>
-<nav><a href="timbers.html" class="">Timbers</a><a href="borer.html" class="">Borer</a><a href="gaps.html" class="">Gaps</a><a href="filling.html" class="">Filling</a><a href="finishes.html" class="on">Finishes</a><a href="index.html#contact">Ask</a></nav></header>
+<nav><a href="timbers.html" class="">Timbers</a><a href="borer.html" class="">Borer</a><a href="gaps.html" class="">Gaps</a><a href="filling.html" class="">Filling</a><a href="finishes.html" class="on">Finishes</a><a href="story.html" class="">Story</a><a href="before-you-sand.html" class="">Before you sand</a><a href="index.html#contact">Ask</a></nav></header>
 <div class="top">
 <div class="banner  " style="background-image:url(img/p44.jpg)"><div class="inner">
-<p class="kicker">Floor guide</p><h1 class="ghost" data-t="Finishes and colour.">Finishes and colour.</h1><p class="lead">How each finish changes the look of the timber, how stain behaves, and what it adds to the job.</p></div></div></div>
+<p class="kicker">Floor guide</p><h1 class="ghost" data-t="Finishes and colour.">Finishes and colour.</h1><p class="lead">How each finish changes the look of the timber, how stain behaves, and what we don’t know yet.</p></div></div></div>
 <section><div class="col">
-<div class="prose shift rv"><p>The finish does two jobs: it protects the timber, and it decides the colour you’ll live with. The same board looks different under each system. Pick one below to see the direction it pushes the colour.</p></div>
+<div class="myth rv"><div><span class="mk">What people often say</span><p>“It will go orange and glossy.”</p></div>
+<div><span class="mk">What we found</span><p>It depends on the finish. Solvent-based polyurethane adds a warm amber and keeps warming with age. Water-based stays paler. Hardwax oil enriches the grain at a low sheen. And sheen is a separate choice: lower sheens hide scratches, dust and footprints better than gloss.</p></div></div>
+<div class="prose shift rv"><p>The finish does two jobs: it protects the timber, and it decides the colour you’ll live with. The same board looks different under each system. Pick one below to see the direction it pushes the colour.</p>
+<p>One honest limit: almost everything published on finishes is trade or supplier opinion. We found very little independent testing, so for colour in particular, the only real answer is a sample board of your own timber.</p></div>
 
 <div class="tool rv">
 <div class="swatchrow" id="fb">
 <button class="on" data-f="bare">Bare timber</button><button data-f="water">Water-based poly</button><button data-f="solvent">Solvent-based poly</button><button data-f="oil">Hardwax oil</button><button data-f="stain">With a dark stain</button></div>
 <div class="demo"><b class="base"></b><i id="ov"></i><em id="cap">Sanded, no coating</em></div>
 <div class="verdict" id="fx"></div>
-<div class="note" style="margin-bottom:0"><b>ILLUSTRATION ONLY:</b> a colour overlay on one photo to show the direction of change. The real version will use photographs of the same board under each finish.</div></div>
+<div class="note" style="margin-bottom:0"><b>ILLUSTRATION ONLY:</b> a colour overlay on one photo to show the direction of change, not a measured result. The real version will use photographs of the same board under each finish.</div></div>
 <script>
 const FX={bare:['Sanded, no coating','transparent','The raw timber: pale and slightly dull. Nothing is protected yet.'],
-water:['Water-based polyurethane','rgba(255,255,255,.06)','Stays clear and pale. Keeps the timber close to its natural colour and ambers very little over the years. Quick to dry, low odour.'],
-solvent:['Solvent-based polyurethane','rgba(210,120,20,.28)','Adds a warm amber glow straight away and keeps warming with age. A classic look on rimu and kauri, but the colour change is permanent.'],
-oil:['Hardwax oil','rgba(120,60,10,.30)','Soaks in, deepens the grain and leaves a natural, low-sheen feel. Easy to touch up, but gives less protection against water than polyurethane.'],
-stain:['Stained, then coated','rgba(40,18,8,.62)','Changes the colour completely and hides less than people expect: it shows grain and scratches as much as it covers.']};
+water:['Water-based polyurethane','rgba(255,255,255,.06)','Paler and cooler than the oil-based kinds, with no added amber. Trade sources say it holds its colour well. It dries about twice as fast as oil-based poly and has almost no fumes. The timber itself still ages.'],
+solvent:['Solvent-based polyurethane','rgba(210,120,20,.28)','Adds a warm amber or orange tone, and sources agree it keeps deepening. NZ sources call it the most durable, but it has a strong smell for weeks, and it’s hard to spot-repair.'],
+oil:['Hardwax oil','rgba(120,60,10,.30)','Soaks in and deepens the colour at a low sheen. Local spot repairs are easy. A NZ retailer says it isn’t as hard-wearing as polyurethane, and recoats are needed more often.'],
+stain:['Stained, then coated','rgba(40,18,8,.62)','Changes the colour a lot. It shows the grain and the scratches as much as it covers, and going back means sanding it off.']};
 document.querySelectorAll('#fb button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#fb button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
 const f=FX[b.dataset.f];document.getElementById('ov').style.background=f[1];document.getElementById('cap').textContent=f[0];document.getElementById('fx').textContent=f[2];});
 document.getElementById('fx').textContent=FX.bare[2];
 </script>
 
-<h2 class="rv">How stain behaves</h2>
+<h2 class="rv">At a glance</h2>
+<table class="sheet rv"><tr><th>System</th><th>Colour effect</th><th>Wear</th><th>Smell and cure</th><th>Repairs</th></tr>
+<tr><td>Water-based poly</td><td>Paler, no added amber</td><td>Good. Sources disagree on whether it beats oil-based.</td><td>Low odour, quick to dry</td><td>Hard to patch</td></tr>
+<tr><td>Solvent-based poly</td><td>Warm amber, deepens with age</td><td>Called the most durable by NZ sources; recoat about every ten years</td><td>Strong smell for weeks</td><td>Hard to patch</td></tr>
+<tr><td>Two-pack water-based</td><td>Clear like water-based</td><td>Makers claim the highest. Not independently tested.</td><td>Mixed on site, short working time</td><td>Hard to patch</td></tr>
+<tr><td>Hardwax oil</td><td>Enriches grain, low sheen; pigmented versions add colour</td><td>Less hard than poly; recoat by condition, often 2 to 3 years in busy areas</td><td>Low odour, slow full cure</td><td>Local spot repair</td></tr></table>
+<p class="sub">Penetrating oils and older finishes like wax and shellac are harder to rate: we only found forum reports and trade notes, so we’re leaving them out until we have something better.</p>
+
+<h2 class="rv">What colour will it become?</h2>
 <div class="facts rv">
-<div class="fact"><h3>Soft timbers blotch</h3><p>Pine, kahikatea and sapwood strips take stain unevenly. Hard, tight-grained timbers take it more evenly. We test on an offcut or a hidden corner first.</p></div>
-<div class="fact"><h3>It’s a one-way trip</h3><p>You can go darker, but going lighter means sanding it all off again. Always trial a sample before committing.</p></div>
-<div class="fact"><h3>It adds to the job</h3><p>Sample boards, extra coats, extra drying time and extra care at the edges. We price it as its own line so you can see exactly what it costs.</p></div>
-<div class="fact"><h3>Think about the future</h3><p>A strong colour is a personal choice. If you might sell, a natural or lightly warmed tone keeps the floor appealing to more buyers. It’s your call and your house.</p></div>
+<div class="fact"><h3>The timber changes too</h3><p>Sunlight does most of the work. Rimu goes from dark red toward yellow-brown, kauri darkens, and pine turns amber over the years even under a clear, non-ambering coat.</p></div>
+<div class="fact"><h3>Rimu and matai</h3><p>A NZ retailer says kauri can be lightened to an extent, but matai and rimu can’t. Rimu’s reds push through pale stains, so a pale look on rimu takes testing.</p></div>
+<div class="fact"><h3>Our honest gap</h3><p>We found no measurements of how kauri, rimu or matai darken under each finish. Resene has a colour-change data sheet with tests on all three, but we couldn’t read the results. We’d rather show you a sample than guess.</p></div>
 </div>
 
-<h2 class="rv">At a glance</h2>
-<table class="sheet rv"><tr><th>System</th><th>Colour effect</th><th>Wear</th><th>Smell / cure</th><th>Repairs</th></tr>
-<tr><td>Water-based poly</td><td>Clear, stays pale</td><td>Good to excellent</td><td>Low odour, quick</td><td>Re-coat or sand back</td></tr>
-<tr><td>Solvent poly</td><td>Warm amber, deepens</td><td>Excellent</td><td>Strong smell, slower</td><td>Re-coat or sand back</td></tr>
-<tr><td>Hardwax oil</td><td>Rich, natural, low sheen</td><td>Moderate</td><td>Low odour, slow full cure</td><td>Easy spot repair</td></tr></table>
-<div class="note"><b>DRAFT, Peter to correct:</b> the table is general. Add the systems you actually use and your honest view of how long each lasts.</div>
+<h2 class="rv">Sheen</h2>
+<div class="prose shift rv"><p>Lower sheens hide scratches, dust and footprints. Gloss shows the most, and dark glossy floors are the hardest to keep looking clean. Bright daylight makes satin more noticeable. All of that is consistent across many trade sources, though none are tests.</p></div>
+
+<h2 class="rv">How stain behaves</h2>
+<div class="facts rv">
+<div class="fact"><h3>Softwoods blotch</h3><p>Pine and other softwoods absorb stain unevenly. Fixes include conditioner, gel stains and water-based dye stains, and sources disagree on which works best. We test on an offcut or a hidden corner first.</p></div>
+<div class="fact"><h3>It’s a one-way trip</h3><p>Stain that has soaked in is generally not removable without sanding, so the practical answer to changing a stained floor is to re-sand it. Trial a sample before committing.</p></div>
+<div class="fact"><h3>It adds drying time</h3><p>Water-based finish over oil-based stain can go whitish if it’s coated too early. Sources suggest waits from 8 to 12 hours up to 72 hours, and strongly pigmented stains take longer. “Dry” is not the same as cured.</p></div>
+<div class="fact"><h3>Whites and greys</h3><p>Two-part peroxide bleach is the only kind that changes the timber’s colour, and sources are about oak. We found nothing on how rimu, matai or kauri take bleaching, and one NZ source says rimu’s colour is hard to change.</p></div>
+</div>
+
+<h2 class="rv">What about resale?</h2>
+<div class="prose shift rv"><p>People ask whether the colour you choose adds value. We went looking for a New Zealand study on buyer preference by floor colour or finish and found nothing we’d trust, only opinion and supplier marketing. So we won’t tell you it adds value. We can tell you pale floors are fashionable at the moment, that they show dirt, and that it’s your house and your call.</p></div>
 </div></section>
+<section class="band2 askband"><div class="col"><p class="kicker">One small step</p><h2 class="rv">Want to see it on your own floor?</h2>
+<p class="sub">Send us a photo of the floor you’re thinking about, in daylight, and tell us the colour you’re drawn to. We’ll suggest what to try, and how to test it first.</p>
+<a class="btn" href="mailto:ponsonbyfloorsanding@gmail.com?subject=Photo%20of%20floor%20for%20finish%20advice">Send us a photo</a></div></section>
+<section><div class="col"><div class="src rv"><h3>Where this comes from</h3><ul><li><a href="https://archipro.co.nz/article/oil-hardwax-oil-or-polyurethane-vidaspace" target="_blank" rel="noopener">ArchiPro NZ: oil, hardwax oil or polyurethane</a></li><li><a href="https://archipro.co.nz/article/the-right-wood-choosing-versatile-flooring-timber-freedom-flooring" target="_blank" rel="noopener">ArchiPro NZ: choosing flooring timber</a></li><li><a href="https://secure.resene.co.nz/archspec/datasheets/ProSelect-tech-info/pdf/timber-colour-change.pdf" target="_blank" rel="noopener">Resene: ProSelect timber colour change sheet</a></li><li><a href="https://www.hardwaxoils.com/news/recoating-hardwax-oil-floors.html" target="_blank" rel="noopener">Hardwaxoils.com: recoating hardwax oil floors</a></li><li><a href="https://hardwoodfloorsmag.com/2018/06/01/water-oil-manufacturers-perspective/" target="_blank" rel="noopener">Hardwood Floors magazine: water-based over oil-based stain</a></li></ul>
+<p>Where we haven’t found a reliable source we say so on the page. If you know better, please tell us.</p></div></div></section>
 <section class="contact band2" id="contact">
 <div class="col"><p class="kicker">Questions</p><h2 class="rv">Ask us anything.</h2>
 <p class="sub">If something here didn’t make sense, or you’d like a second opinion on your floor, send a message. And when you’re ready, we’d love to take a look at your floor.</p>
 <a class="btn" href="mailto:ponsonbyfloorsanding@gmail.com">Email Kiri</a><a class="btn ghostb" href="tel:0272225548">027 222 5548</a></div></section>
 <footer><img src="img/footer.png" alt="Kiri Kotara 027 222 5548 ponsonbyfloorsanding@gmail.com"></footer>
-<div class="draftbar">EARLY DRAFT: a raw template to show the idea. Not the finished site.</div><div id="tip"></div><script src="main.js?v=7"></script></body></html>
+<div class="draftbar">EARLY DRAFT: a raw template to show the idea. Not the finished site.</div><div id="tip"></div><script src="main.js?v=8"></script></body></html>

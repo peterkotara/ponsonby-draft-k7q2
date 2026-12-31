@@ -231,3 +231,24 @@ body{padding-bottom:34px}
 #gm.open .gm-ph img{transform:none}
 #gm .gm-ph figcaption{margin-top:14px;color:#d8d0c4;font-size:17px}
 .zoom{cursor:zoom-in}
+
+/* v8: myth-versus-truth opening, "we don't know yet", photo step, sources, myth list on home */
+.myth{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0 0 50px;border:1px solid var(--line)}
+.myth>div{padding:24px 28px}
+.myth>div:first-child{background:#171717;border-right:1px solid var(--line)}
+.myth>div:last-child{background:var(--bg2);border-top:0;box-shadow:inset 4px 0 0 var(--red)}
+.myth .mk{display:block;font:600 12px 'Nunito Sans';letter-spacing:.2em;text-transform:uppercase;color:var(--red2);margin-bottom:8px}
+.myth p{margin:0;font-size:17px;line-height:1.55}
+.myth>div:first-child p{font-size:22px;line-height:1.35;color:#fff;font-style:italic}
+@media(max-width:800px){.myth{grid-template-columns:1fr}.myth>div:first-child{border-right:0;border-bottom:1px solid var(--line)}}
+.dk{color:var(--mute);font-style:italic}
+.askband{text-align:left}
+.src{margin:50px 0 10px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.src h3{margin:0 0 8px;font-size:14px;letter-spacing:.12em}
+.src ul{margin:0 0 10px;padding-left:20px}.src a{color:var(--wood)}.src p{margin:0}
+.mythlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.mythlist a{display:block;background:var(--bg);border-top:4px solid var(--red);padding:20px 22px;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.mythlist a:hover{transform:translate(-4px,-6px);box-shadow:8px 10px 0 rgba(170,0,0,.7)}
+.mythlist span{display:block;font:italic 20px/1.35 'Nunito Sans';color:#fff;margin-bottom:10px}
+.mythlist b{display:block;font-weight:300;font-size:15.5px;line-height:1.55;color:#d8d0c4}
+.tiles{grid-template-columns:repeat(4,1fr)}
