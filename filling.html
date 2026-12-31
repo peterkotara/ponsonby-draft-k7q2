@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Filling — Ponsonby Floor Sanding (draft)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="index.html"><img src="img/ring.svg" alt=""><span>Ponsonby Floor Sanding</span></a>
+<nav><a href="timbers.html" class="">Timbers</a><a href="borer.html" class="">Borer</a><a href="gaps.html" class="">Gaps</a><a href="filling.html" class="on">Filling</a><a href="finishes.html" class="">Finishes</a><a href="index.html#contact">Quote</a></nav></header>
+<div class="top">
+<div class="banner flip " style="background-image:url(img/p54.jpg)"><div class="inner">
+<p class="kicker">Floor guide</p><h1 class="ghost" data-t="Filling: what, when and how much.">Filling: what, when and how much.</h1><p class="lead">Three ways to fill a gap, what each costs, and why the width of the gap decides almost everything.</p></div></div></div>
+<section><div class="col">
+<div class="prose shift rv">
+<p>Filling gets a lot of attention at the moment, and a lot of it is confusing. The honest answer is that the best choice depends on <b>how wide the gap is</b>, <b>how deep it goes</b>, and <b>whether the floor moves</b>. Here is how the three common systems compare.</p></div>
+
+<div class="cmp rv">
+<div class="fact"><h3>Water-based filler<small>Acrylic or water-based putty, often mixed with sanding dust</small></h3>
+<p><span class="yes">Good for</span> nail holes and hairline gaps.<br>Quick, low odour, sands easily, inexpensive.<br><span class="no">Limits</span> shrinks as it dries, so wider gaps crack or sink. Little strength, and can lift under some finishes.</p></div>
+<div class="fact"><h3>Solvent-based filler<small>Single-pack filler or dust-and-binder mix</small></h3>
+<p><span class="yes">Good for</span> small to medium gaps in stable floors, and a good colour match.<br>Holds better than water-based in narrow joints.<br><span class="no">Limits</span> slower, stronger smell, and still not flexible enough for a floor that moves a lot.</p></div>
+<div class="fact"><h3>Two-pack epoxy<small>Resin and hardener, mixed on site</small></h3>
+<p><span class="yes">Good for</span> wider permanent gaps, cracks and repairs. Very strong, hardly shrinks.<br><span class="no">Limits</span> expensive, and every extra millimetre of width uses a lot more product. Cures rigid, so a floor that keeps moving can crack beside it. It also needs a backing so it doesn’t run through to the subfloor.</p></div></div>
+
+<h2 class="rv">Why wide gaps cost so much</h2>
+<div class="prose shift rv"><p>The volume of filler is simple geometry: <b>width × depth × length</b>. Double the width and you double the product, and the labour of getting it in cleanly goes up with it. Try it below.</p></div>
+
+<div class="tool rv" id="calc">
+<label>Gap width: <b id="wv">3</b> mm</label><input type="range" id="w" min="0.5" max="12" step="0.5" value="3">
+<label>Depth filled: <b id="dv">10</b> mm</label><input type="range" id="d" min="3" max="20" step="1" value="10">
+<label>Total length of gap in the room (metres)</label><input type="number" id="l" value="60">
+<label>Product price ($ per litre, placeholder)</label><input type="number" id="p" value="90">
+<div class="out"><div><b id="vol">–</b><span>litres of filler</span></div><div><b id="cost">–</b><span>product cost (excl. labour)</span></div><div><b id="mult">–</b><span>compared with a 1&nbsp;mm gap</span></div></div>
+<div class="verdict" id="verdict"></div>
+<div class="note" style="margin-bottom:0"><b>SKETCH ONLY:</b> the volume is real geometry. The price is a placeholder, the advice bands are rough, and the final version will use Peter’s own costing profile and thresholds.</div>
+</div>
+
+<h2 class="rv">Kitchens and bathrooms</h2>
+<div class="prose shift rv">
+<p>The Building Code asks that floors in rooms with sanitary fixtures be “impervious and easily cleaned” (<a href="https://building.govt.nz/building-code-compliance/e-moisture/e3-internal-moisture" style="color:var(--red2)">clause E3</a>). Filling the joints of a timber floor doesn’t make it waterproof, and since November 2021 there has been no ready-made Acceptable Solution for timber floors in wet areas. We’ll always tell you plainly what a timber floor can and can’t do in a wet room.</p>
+<div class="note"><b>TO CHECK:</b> I found no Auckland rule requiring epoxy filling in kitchens or bathrooms. Auckland Council’s wet-area timber guide may be out of date. This section needs checking with Council or a building consent specialist before going live.</div></div>
+</div></section>
+<script>
+const $=id=>document.getElementById(id);
+function calc(){const w=+$('w').value,d=+$('d').value,l=+$('l').value||0,p=+$('p').value||0;
+$('wv').textContent=w;$('dv').textContent=d;
+const litres=w*d*l/1000;$('vol').textContent=litres.toFixed(1);$('cost').textContent='$'+Math.round(litres*p).toLocaleString();$('mult').textContent=(w/1).toFixed(1)+'×';
+let v;if(w<=1.5)v='<b>Very narrow.</b> Usually not worth filling. A flexible filler or simply leaving it is fine.';
+else if(w<=3)v='<b>Narrow.</b> A flexible filler can work, but check whether the gap changes with the seasons first.';
+else if(w<=6)v='<b>Medium.</b> Product use climbs quickly here. Timber strips or a backed resin fill are worth pricing against each other.';
+else v='<b>Wide.</b> Epoxy would soak up a lot of product. Glued timber strips are usually the better value and the more durable fix.';
+$('verdict').innerHTML=v;}
+['w','d','l','p'].forEach(i=>$(i).addEventListener('input',calc));calc();
+</script>
+<section class="contact band2" id="contact">
+<div class="col"><p class="kicker">Get a quote</p><h2 class="rv">Tell us about your floor.</h2>
+<p class="sub">Send a few photos and the rough size of the rooms. We’ll come and measure up.</p>
+<a class="btn" href="mailto:ponsonbyfloorsanding@gmail.com">Email Kiri</a><a class="btn ghostb" href="tel:0272225548">027 222 5548</a></div></section>
+<footer><img src="img/footer.png" alt="Kiri Kotara 027 222 5548 ponsonbyfloorsanding@gmail.com"></footer>
+<div class="draftbar">EARLY DRAFT: a raw template to show the idea. Not the finished site.</div><div id="tip"></div><script src="main.js"></script></body></html>

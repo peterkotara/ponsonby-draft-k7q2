@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Finishes — Ponsonby Floor Sanding (draft)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="index.html"><img src="img/ring.svg" alt=""><span>Ponsonby Floor Sanding</span></a>
+<nav><a href="timbers.html" class="">Timbers</a><a href="borer.html" class="">Borer</a><a href="gaps.html" class="">Gaps</a><a href="filling.html" class="">Filling</a><a href="finishes.html" class="on">Finishes</a><a href="index.html#contact">Quote</a></nav></header>
+<div class="top">
+<div class="banner  " style="background-image:url(img/p31.jpg)"><div class="inner">
+<p class="kicker">Floor guide</p><h1 class="ghost" data-t="Finishes and colour.">Finishes and colour.</h1><p class="lead">How each finish changes the look of the timber, how stain behaves, and what it adds to the job.</p></div></div></div>
+<section><div class="col">
+<div class="prose shift rv"><p>The finish does two jobs: it protects the timber, and it decides the colour you’ll live with. The same board looks different under each system. Pick one below to see the direction it pushes the colour.</p></div>
+
+<div class="tool rv">
+<div class="swatchrow" id="fb">
+<button class="on" data-f="bare">Bare timber</button><button data-f="water">Water-based poly</button><button data-f="solvent">Solvent-based poly</button><button data-f="oil">Hardwax oil</button><button data-f="stain">With a dark stain</button></div>
+<div class="demo"><b class="base"></b><i id="ov"></i><em id="cap">Sanded, no coating</em></div>
+<div class="verdict" id="fx"></div>
+<div class="note" style="margin-bottom:0"><b>ILLUSTRATION ONLY:</b> a colour overlay on one photo to show the direction of change. The real version will use photographs of the same board under each finish.</div></div>
+<script>
+const FX={bare:['Sanded, no coating','transparent','The raw timber: pale and slightly dull. Nothing is protected yet.'],
+water:['Water-based polyurethane','rgba(255,255,255,.06)','Stays clear and pale. Keeps the timber close to its natural colour and ambers very little over the years. Quick to dry, low odour.'],
+solvent:['Solvent-based polyurethane','rgba(210,120,20,.28)','Adds a warm amber glow straight away and keeps warming with age. A classic look on rimu and kauri, but the colour change is permanent.'],
+oil:['Hardwax oil','rgba(120,60,10,.30)','Soaks in, deepens the grain and leaves a natural, low-sheen feel. Easy to touch up, but gives less protection against water than polyurethane.'],
+stain:['Stained, then coated','rgba(40,18,8,.62)','Changes the colour completely and hides less than people expect: it shows grain and scratches as much as it covers.']};
+document.querySelectorAll('#fb button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#fb button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+const f=FX[b.dataset.f];document.getElementById('ov').style.background=f[1];document.getElementById('cap').textContent=f[0];document.getElementById('fx').textContent=f[2];});
+document.getElementById('fx').textContent=FX.bare[2];
+</script>
+
+<h2 class="rv">How stain behaves</h2>
+<div class="facts rv">
+<div class="fact"><h3>Soft timbers blotch</h3><p>Pine, kahikatea and sapwood strips take stain unevenly. Hard, tight-grained timbers take it more evenly. We test on an offcut or a hidden corner first.</p></div>
+<div class="fact"><h3>It’s a one-way trip</h3><p>You can go darker, but going lighter means sanding it all off again. Always trial a sample before committing.</p></div>
+<div class="fact"><h3>It adds to the job</h3><p>Sample boards, extra coats, extra drying time and extra care at the edges. We price it as its own line so you can see exactly what it costs.</p></div>
+<div class="fact"><h3>Think about the future</h3><p>A strong colour is a personal choice. If you might sell, a natural or lightly warmed tone keeps the floor appealing to more buyers. It’s your call and your house.</p></div>
+</div>
+
+<h2 class="rv">At a glance</h2>
+<table class="sheet rv"><tr><th>System</th><th>Colour effect</th><th>Wear</th><th>Smell / cure</th><th>Repairs</th></tr>
+<tr><td>Water-based poly</td><td>Clear, stays pale</td><td>Good to excellent</td><td>Low odour, quick</td><td>Re-coat or sand back</td></tr>
+<tr><td>Solvent poly</td><td>Warm amber, deepens</td><td>Excellent</td><td>Strong smell, slower</td><td>Re-coat or sand back</td></tr>
+<tr><td>Hardwax oil</td><td>Rich, natural, low sheen</td><td>Moderate</td><td>Low odour, slow full cure</td><td>Easy spot repair</td></tr></table>
+<div class="note"><b>DRAFT, Peter to correct:</b> the table is general. Add the systems you actually use and your honest view of how long each lasts.</div>
+</div></section>
+<section class="contact band2" id="contact">
+<div class="col"><p class="kicker">Get a quote</p><h2 class="rv">Tell us about your floor.</h2>
+<p class="sub">Send a few photos and the rough size of the rooms. We’ll come and measure up.</p>
+<a class="btn" href="mailto:ponsonbyfloorsanding@gmail.com">Email Kiri</a><a class="btn ghostb" href="tel:0272225548">027 222 5548</a></div></section>
+<footer><img src="img/footer.png" alt="Kiri Kotara 027 222 5548 ponsonbyfloorsanding@gmail.com"></footer>
+<div class="draftbar">EARLY DRAFT: a raw template to show the idea. Not the finished site.</div><div id="tip"></div><script src="main.js"></script></body></html>
